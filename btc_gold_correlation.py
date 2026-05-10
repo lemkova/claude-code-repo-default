@@ -11,7 +11,7 @@ import yfinance as yf
 START_FETCH = "2025-11-15"
 END_FETCH = "2026-05-11"
 PLOT_START = "2026-01-01"
-WINDOW = 30
+WINDOW = 7
 
 
 def fetch_close(ticker: str) -> pd.Series:
@@ -66,7 +66,7 @@ ax2.set_xlabel("Date")
 ax2.grid(alpha=0.3)
 
 plt.tight_layout()
-out = "/home/user/claude-code-repo-default/btc_gold_correlation.png"
+out = "/home/user/claude-code-repo-default/btc_gold_correlation_7d.png"
 plt.savefig(out, dpi=130)
 print(f"Saved {out}")
 
